@@ -111,6 +111,7 @@ export default function Home() {
             {mode === AppMode.PRACTICE && <PracticeMode />}
             {mode === AppMode.TEST_GENERATOR && <TestGenerator />}
             {mode === AppMode.FORMULAS && <FormulaSystematizer />}
+
           </div>
         </div>
       </main>
